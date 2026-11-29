@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[SAP](https://www.sap.com)** | **[SAP iXp Intern - Product Management, Event Technology & Digital Platforms [Newtown Square, PA]](https://jobright.ai/jobs/info/6af7e7efc7349029d70992fd?utm_campaign=1047&utm_source=git)** | Newtown Square, Pennsylvania, United States | Hybrid | Nov 29 |
 | **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6ab6caf8d7fde2c08ec8979f?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Nov 29 |
 | **[Valorantum](valorantum.net)** | **[Development Product Management Intern](https://jobright.ai/jobs/info/6b0c468235efce80a22a41c2?utm_campaign=1047&utm_source=git)** | East Aurora, NY, United States | On Site | Nov 29 |
 | **[Fanatics](http://www.fanaticsinc.com)** | **[Summer 2027 Internship - Product Intern](https://jobright.ai/jobs/info/6af9ae589501ee962015ef02?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | On Site | Nov 29 |
@@ -112,7 +113,7 @@ For a complete list, click the following sortable link below:
 | **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6af69129af034cc4ddad1762?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
 | **[BMO](http://www.bmo.com)** | **[Product Associate, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b093d9d3075e481a8f08546?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 26 |
 | **[Desjardins](https://www.desjardins.com)** | **[Internship, IT sector, Fall 2026](https://jobright.ai/jobs/info/6ae93949e50c01a743a87e02?utm_campaign=1047&utm_source=git)** | Montréal, Quebec, Canada | Hybrid | Nov 26 |
-| **[Blackhawk Network](http://www.blackhawknetwork.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6ad5bff154bbabbab06eee09?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | On Site | Nov 26 |
+| **[Blackhawk Network](http://www.blackhawknetwork.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6a95b6b44c22023a079354f5?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | On Site | Nov 26 |
 | ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6ad5bff854bbabbab06eee16?utm_campaign=1047&utm_source=git)** | Pleasanton, CA, United States | On Site | Nov 26 |
 | **[Hill's Pet Nutrition](https://www.hillspet.com)** | **[Digital Product Management Intern](https://jobright.ai/jobs/info/6b087096cc765a1208d9c513?utm_campaign=1047&utm_source=git)** | Overland Park, KS, United States | On Site | Nov 26 |
 | **[Hourglass Cosmetics](https://www.hourglasscosmetics.com)** | **[Intern, Product Development](https://jobright.ai/jobs/info/6b00e57b0ae14188d58c2364?utm_campaign=1047&utm_source=git)** | West Hollywood, CA, United States | On Site | Nov 26 |
@@ -129,10 +130,10 @@ For a complete list, click the following sortable link below:
 | **[OpenSesame](http://www.OpenSesame.com)** | **[Product Internship - Summer 2027](https://jobright.ai/jobs/info/6b0775b82c2b1d2eebe151cb?utm_campaign=1047&utm_source=git)** | United States | Remote | Nov 25 |
 | **[TikTok](https://www.tiktok.com)** | **[TTS US Category Creator Strategy Project Intern (TikTok Shop - Operations) - 2026 Start (BS/MS)](https://jobright.ai/jobs/info/6a3e38d9882f121f56a39a93?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | On Site | Nov 25 |
 | **[Docusign](http://www.docusign.com)** | **[Product Manager Intern](https://jobright.ai/jobs/info/6b07437b6c5083822fdc83ac?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
-| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0736f6fbcb892eea5e16f6?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
-| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0714c920135524ca729992?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 25 |
 | ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0712b708b131a5c6577729?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
 | ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6aee208fd20350c7a5078dff?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
+| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0736f6fbcb892eea5e16f6?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
+| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0714c920135524ca729992?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 25 |
 | **[QuEra Computing Inc.](https://www.quera.com)** | **[Internship – Technical Product Management](https://jobright.ai/jobs/info/6b0774b220135524ca72ccff?utm_campaign=1047&utm_source=git)** | Boston, MA, United States | On Site | Nov 25 |
 | **[Brilliant Infotech Inc.](http://brilliantinfotech.com)** | **[Product Intern(AI)-W2 position](https://jobright.ai/jobs/info/6b07473a6c5083822fdc85f4?utm_campaign=1047&utm_source=git)** | Edison, NJ, United States | On Site | Nov 25 |
 | **[Uber](https://www.uber.com)** | **[2027 Product Management Intern, US](https://jobright.ai/jobs/info/6afcbcc32ac165125e4cc044?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 25 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Intuitive](https://www.intuitive.com/)** | **[Product Management MBA Intern](https://jobright.ai/jobs/info/6b05fd930e7eacd1ea6451ff?utm_campaign=1047&utm_source=git)** | Sunnyvale, CA, United States | On Site | Nov 24 |
 | **[Brim Financial](https://brimfinancial.com/)** | **[Associate Product Manager Intern](https://jobright.ai/jobs/info/6ae15bf1de23f466ec8be63e?utm_campaign=1047&utm_source=git)** | Canada | Remote | Nov 24 |
 | **[Nikkiso Clean Energy & Industrial Gases](https://nikkisoceig.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b0650b887d3139cb4fa0991?utm_campaign=1047&utm_source=git)** | Huntington Beach, CA, United States | On Site | Nov 24 |
-| **[TikTok](https://www.tiktok.com)** | **[Product Manager Intern (Signal and Identity Product) - 2027 Summer](https://jobright.ai/jobs/info/6a7c2fc8a346cb6c8d5ed2d0?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Nov 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
