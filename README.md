@@ -58,10 +58,10 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Electronic Arts (EA)](https://www.ea.com)** | **[Business and Technology Intern: Live and VIP Product](https://jobright.ai/jobs/info/6af473ea2278454e18c3541d?utm_campaign=1047&utm_source=git)** | Austin, TX, United States | Hybrid | Nov 28 |
-| **[Shure](http://www.shure.com)** | **[Global Product Management Intern (Conferencing)](https://jobright.ai/jobs/info/6a989df011f73b6462c8fad5?utm_campaign=1047&utm_source=git)** | Niles, IL, United States | Hybrid | Nov 28 |
+| **[Shure](http://www.shure.com)** | **[Global Product Management Intern (Conferencing)](https://jobright.ai/jobs/info/6a995d758a8b765bc55f2aaf?utm_campaign=1047&utm_source=git)** | Niles, IL, United States | Hybrid | Nov 28 |
 | **[Docusign](http://www.docusign.com)** | **[Product Manager Intern](https://jobright.ai/jobs/info/6b00ace40f536e0ba7276185?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 28 |
-| **[IBM](http://www.ibm.com)** | **[Product Management Intern 2027](https://jobright.ai/jobs/info/6ae9f6042b0b1eb5805b525a?utm_campaign=1047&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Nov 28 |
-| ↳ | **[Product Manager Intern 2027](https://jobright.ai/jobs/info/6ac7cb81fe8f33a85d4fd32d?utm_campaign=1047&utm_source=git)** | Lowell, Massachusetts, United States | Hybrid | Nov 28 |
+| **[IBM](http://www.ibm.com)** | **[Product Manager Intern 2027](https://jobright.ai/jobs/info/6ac7cb81fe8f33a85d4fd32d?utm_campaign=1047&utm_source=git)** | Lowell, Massachusetts, United States | Hybrid | Nov 28 |
+| ↳ | **[Product Management Intern 2027](https://jobright.ai/jobs/info/6ae9f6042b0b1eb5805b525a?utm_campaign=1047&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Nov 28 |
 | ↳ | **[Product Manager Intern 2027](https://jobright.ai/jobs/info/6a9e341e75edfa11b47108b8?utm_campaign=1047&utm_source=git)** | Lowell, MA, United States | Hybrid | Nov 28 |
 | **[Honeywell Technologies](http://www.honeywell.com)** | **[Product Management Intern (MBA)](https://jobright.ai/jobs/info/6aee3773caf8e660b87dd31b?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | Hybrid | Nov 28 |
 | **[IBM](http://www.ibm.com)** | **[Product Manager Intern 2027](https://jobright.ai/jobs/info/6aedf8ce5c81f621d310fe5c?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | Hybrid | Nov 28 |
@@ -117,8 +117,8 @@ For a complete list, click the following sortable link below:
 | **[OpenSesame](http://www.OpenSesame.com)** | **[Product Internship - Summer 2027](https://jobright.ai/jobs/info/6b0775b82c2b1d2eebe151cb?utm_campaign=1047&utm_source=git)** | United States | Remote | Nov 25 |
 | **[TikTok](https://www.tiktok.com)** | **[TTS US Category Creator Strategy Project Intern (TikTok Shop - Operations) - 2026 Start (BS/MS)](https://jobright.ai/jobs/info/6a3e38d9882f121f56a39a93?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | On Site | Nov 25 |
 | **[Docusign](http://www.docusign.com)** | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0712b708b131a5c6577729?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
-| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6aee208fd20350c7a5078dff?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
 | ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0714c920135524ca729992?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 25 |
+| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6aee208fd20350c7a5078dff?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
 | ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b07437b6c5083822fdc83ac?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
 | ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0736f6fbcb892eea5e16f6?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
 | **[QuEra Computing Inc.](https://www.quera.com)** | **[Internship – Technical Product Management](https://jobright.ai/jobs/info/6b0774b220135524ca72ccff?utm_campaign=1047&utm_source=git)** | Boston, MA, United States | On Site | Nov 25 |
@@ -147,9 +147,9 @@ For a complete list, click the following sortable link below:
 | **[TikTok](https://www.tiktok.com)** | **[Product Manager Intern (Signal and Identity Product) - 2027 Summer](https://jobright.ai/jobs/info/6a7c2fc8a346cb6c8d5ed2d0?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Nov 24 |
 | **[Rubrik](http://rubrik.com)** | **[Product Management Intern (MSP), Winter 2027](https://jobright.ai/jobs/info/6b05e5113e56157448ed18e7?utm_campaign=1047&utm_source=git)** | Palo Alto, CA, United States | On Site | Nov 24 |
 | **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Product Operations](https://jobright.ai/jobs/info/6ad13fcd3d3a5aa909b390b2?utm_campaign=1047&utm_source=git)** | Austin, TX, United States | On Site | Nov 24 |
-| **[NVIDIA](https://www.nvidia.com)** | **[Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027](https://jobright.ai/jobs/info/6b076329fbcb892eea5e2aeb?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Nov 24 |
+| **[NVIDIA](https://www.nvidia.com)** | **[Product Management MBA Intern, Data Center GPU - Summer 2027](https://jobright.ai/jobs/info/6ae56a7eeab1f967309814f6?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Nov 24 |
 | ↳ | **[Product Management Space Compute MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b073a7afbcb892eea5e19fb?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Nov 24 |
-| ↳ | **[Product Management MBA Intern, Data Center GPU - Summer 2027](https://jobright.ai/jobs/info/6ae56a7eeab1f967309814f6?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Nov 24 |
+| ↳ | **[Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027](https://jobright.ai/jobs/info/6b076329fbcb892eea5e2aeb?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Nov 24 |
 | **[Snowflake](https://www.snowflake.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0619c40e7eacd1ea646171?utm_campaign=1047&utm_source=git)** | Menlo Park, CA, United States | On Site | Nov 24 |
 | **[Rubrik](http://rubrik.com)** | **[Product Management Intern (RCV), Summer 2027](https://jobright.ai/jobs/info/6af37386f6053e296fc7caac?utm_campaign=1047&utm_source=git)** | Palo Alto, CA, United States | On Site | Nov 24 |
 | **[Walmart](http://www.walmart.com)** | **[Summer 2027 MBA Intern: APD Product Manager - MBA](https://jobright.ai/jobs/info/6b00ae38dfa58e4c244dd655?utm_campaign=1047&utm_source=git)** | Bentonville, AR, United States | On Site | Nov 24 |
