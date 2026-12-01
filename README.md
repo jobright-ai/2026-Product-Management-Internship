@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[RPIA Capital Management](https://www.rpia.ca)** | **[Intern, National Accounts & Product Strategy](https://jobright.ai/jobs/info/6b0ee290b92357529f91e99c?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 01 |
 | **[TikTok](https://www.tiktok.com)** | **[Product Operations Intern (PGC) - 2027 Summer](https://jobright.ai/jobs/info/6a8ce2c7cde3717f9e9bf983?utm_campaign=1047&utm_source=git)** | Los Angeles, United States | On Site | Dec 01 |
 | **[Autodesk](http://www.autodesk.com)** | **[Intern, Product Management - Manufacturing](https://jobright.ai/jobs/info/6adf7ded9a8c91d5c3585c96?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 01 |
 | **[Amplify](http://www.amplify.com)** | **[Summer 2027: Product Management Intern](https://jobright.ai/jobs/info/6ad66a85950ef68d51839aa2?utm_campaign=1047&utm_source=git)** | United States | Remote | Dec 01 |
@@ -71,14 +72,14 @@ For a complete list, click the following sortable link below:
 | **[Enterprise](https://www.enterprise.com)** | **[Product Management Internship - Summer 2027](https://jobright.ai/jobs/info/6b0e174f0b5cbee9a01eccfd?utm_campaign=1047&utm_source=git)** | St. Louis, MO, United States | Hybrid | Nov 30 |
 | **[Henkel](http://www.henkel.com)** | **[Product and Application Intern - Summer 2027](https://jobright.ai/jobs/info/6b0df38c2899ca384738bd6e?utm_campaign=1047&utm_source=git)** | Madison Heights, MI, United States | On Site | Nov 30 |
 | ↳ | **[Product Development Intern - Summer 2027](https://jobright.ai/jobs/info/6aa49a6d8275e3a211761056?utm_campaign=1047&utm_source=git)** | Mentor, OH, United States | On Site | Nov 30 |
-| ↳ | **[Product Development Intern – Summer 2027](https://jobright.ai/jobs/info/6b0df3ca4ecd54c2a7ecc788?utm_campaign=1047&utm_source=git)** | Rocky Hill, CT, United States | On Site | Nov 30 |
 | ↳ | **[Product Development Intern - Summer 2027](https://jobright.ai/jobs/info/6aa1a20e2f936e4a53dad1dc?utm_campaign=1047&utm_source=git)** | Elgin, IL, United States | On Site | Nov 30 |
+| ↳ | **[Product Development Intern – Summer 2027](https://jobright.ai/jobs/info/6b0df3ca4ecd54c2a7ecc788?utm_campaign=1047&utm_source=git)** | Rocky Hill, CT, United States | On Site | Nov 30 |
 | **[ServiceNow](http://www.servicenow.com)** | **[Sr Outbound Product Manager Intern (MBA Summer 2027)](https://jobright.ai/jobs/info/6af7b2c8d0eefb7d11b8f055?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Nov 30 |
 | ↳ | **[Sr Inbound Product Manager Intern (MBA Summer 2027)](https://jobright.ai/jobs/info/6af795788242286400646f8c?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Nov 30 |
 | **[SAP](https://www.sap.com)** | **[SAP iXp Intern - Product Management, Event Technology & Digital Platforms [Newtown Square, PA]](https://jobright.ai/jobs/info/6af7e7efc7349029d70992fd?utm_campaign=1047&utm_source=git)** | Newtown Square, Pennsylvania, United States | Hybrid | Nov 30 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Product Management MBA Intern, Laptop - Summer 2027](https://jobright.ai/jobs/info/6b07704c6c5083822fdc9aeb?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Nov 30 |
-| **[IBM](http://www.ibm.com)** | **[Product Management Intern 2027](https://jobright.ai/jobs/info/6ae9f6042b0b1eb5805b525a?utm_campaign=1047&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Nov 30 |
-| ↳ | **[Product Manager Intern 2027](https://jobright.ai/jobs/info/6a9e341e75edfa11b47108b8?utm_campaign=1047&utm_source=git)** | Lowell, MA, United States | Hybrid | Nov 30 |
+| **[IBM](http://www.ibm.com)** | **[Product Manager Intern 2027](https://jobright.ai/jobs/info/6a9e341e75edfa11b47108b8?utm_campaign=1047&utm_source=git)** | Lowell, MA, United States | Hybrid | Nov 30 |
+| ↳ | **[Product Management Intern 2027](https://jobright.ai/jobs/info/6ae9f6042b0b1eb5805b525a?utm_campaign=1047&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Nov 30 |
 | **[Databricks](https://www.databricks.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6a5908d763a8f619507bfd68?utm_campaign=1047&utm_source=git)** | Bellevue, WA, United States | On Site | Nov 30 |
 | **[Enterprise Mobility](https://www.enterprisemobility.com/)** | **[Product Management Internship - Summer 2027](https://jobright.ai/jobs/info/6b0dd7e139539c788e6dc7cd?utm_campaign=1047&utm_source=git)** | St. Louis, MO, United States | Hybrid | Nov 30 |
 | **[Zynga](http://www.zynga.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b0dba8e39539c788e6db6e7?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 30 |
@@ -132,8 +133,8 @@ For a complete list, click the following sortable link below:
 | **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6af69129af034cc4ddad1762?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
 | **[BMO](http://www.bmo.com)** | **[Product Associate, Summer 2027 (Co-op/Internship) - 4 Months](https://jobright.ai/jobs/info/6b093d9d3075e481a8f08546?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | On Site | Nov 26 |
 | **[Desjardins](https://www.desjardins.com)** | **[Internship, IT sector, Fall 2026](https://jobright.ai/jobs/info/6ae93949e50c01a743a87e02?utm_campaign=1047&utm_source=git)** | Montréal, Quebec, Canada | Hybrid | Nov 26 |
-| **[Blackhawk Network](http://www.blackhawknetwork.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6a95b6b44c22023a079354f5?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | On Site | Nov 26 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6a95b6b69fcec5442372ea03?utm_campaign=1047&utm_source=git)** | Pleasanton, CA, United States | On Site | Nov 26 |
+| **[Blackhawk Network](http://www.blackhawknetwork.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6ad5bff854bbabbab06eee16?utm_campaign=1047&utm_source=git)** | Pleasanton, CA, United States | On Site | Nov 26 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6a95b6b44c22023a079354f5?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | On Site | Nov 26 |
 | **[Hill's Pet Nutrition](https://www.hillspet.com)** | **[Digital Product Management Intern](https://jobright.ai/jobs/info/6b087096cc765a1208d9c513?utm_campaign=1047&utm_source=git)** | Overland Park, KS, United States | On Site | Nov 26 |
 | **[Hourglass Cosmetics](https://www.hourglasscosmetics.com)** | **[Intern, Product Development](https://jobright.ai/jobs/info/6b00e57b0ae14188d58c2364?utm_campaign=1047&utm_source=git)** | West Hollywood, CA, United States | On Site | Nov 26 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Product Development Co-op, Shark (January through June)](https://jobright.ai/jobs/info/6aebace6765815f7d7462b6f?utm_campaign=1047&utm_source=git)** | Needham, MA, United States | On Site | Nov 26 |
@@ -148,13 +149,12 @@ For a complete list, click the following sortable link below:
 | **[CNH](http://www.cnhindustrial.com)** | **[Junior Product Manager Intern](https://jobright.ai/jobs/info/6b07f6ea0bb3d71a62319837?utm_campaign=1047&utm_source=git)** | New Holland, PA, United States | On Site | Nov 26 |
 | **[OpenSesame](http://www.OpenSesame.com)** | **[Product Internship - Summer 2027](https://jobright.ai/jobs/info/6b0775b82c2b1d2eebe151cb?utm_campaign=1047&utm_source=git)** | United States | Remote | Nov 25 |
 | **[Docusign](http://www.docusign.com)** | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0712b708b131a5c6577729?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
-| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0714c920135524ca729992?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 25 |
-| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0736f6fbcb892eea5e16f6?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
 | ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b07437b6c5083822fdc83ac?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
 | ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6aee208fd20350c7a5078dff?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
+| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0714c920135524ca729992?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 25 |
+| ↳ | **[Product Manager Intern](https://jobright.ai/jobs/info/6b0736f6fbcb892eea5e16f6?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 25 |
 | **[QuEra Computing Inc.](https://www.quera.com)** | **[Internship – Technical Product Management](https://jobright.ai/jobs/info/6b0774b220135524ca72ccff?utm_campaign=1047&utm_source=git)** | Boston, MA, United States | On Site | Nov 25 |
 | **[Brilliant Infotech Inc.](http://brilliantinfotech.com)** | **[Product Intern(AI)-W2 position](https://jobright.ai/jobs/info/6b07473a6c5083822fdc85f4?utm_campaign=1047&utm_source=git)** | Edison, NJ, United States | On Site | Nov 25 |
 | **[Uber](https://www.uber.com)** | **[2027 Product Management Intern, US](https://jobright.ai/jobs/info/6afcbcc32ac165125e4cc044?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 25 |
 | **[Qualcomm](http://www.qualcomm.com)** | **[Product Management Internship - Summer 2027](https://jobright.ai/jobs/info/6aad86ee6956574eac8b6403?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | On Site | Nov 25 |
-| **[American Tower](https://www.americantower.com/)** | **[Product & Strategy Intern](https://jobright.ai/jobs/info/6afe014b758942b6422b6737?utm_campaign=1047&utm_source=git)** | Woburn, MA, United States | Hybrid | Nov 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
