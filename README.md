@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[GoFundMe](http://www.gofundme.com)** | **[MBA Product Management Internship, Summer 2027](https://jobright.ai/jobs/info/6ad80a13e4b94611ab84b3e2?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 02 |
 | **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Blu Product Operations Intern](https://jobright.ai/jobs/info/6b10952b6429fb42eecf9ea4?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 02 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - Product Management Intern](https://jobright.ai/jobs/info/6b109210fb61782b6f9d0c01?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 02 |
 | **[Sanctuary AI](https://www.sanctuary.ai)** | **[Product Management Internship (8-Month Contract)](https://jobright.ai/jobs/info/6b1081bf2359c0f0a54ec5f5?utm_campaign=1047&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 02 |
@@ -87,8 +88,8 @@ For a complete list, click the following sortable link below:
 | **[Motorola Mobility (a Lenovo Company)](http://www.motorola.com/)** | **[Product Management Intern - Summer 2027](https://jobright.ai/jobs/info/6b0f675031395938f8c40e33?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
 | **[goodr](https://goodr.com)** | **[Product Development Intern](https://jobright.ai/jobs/info/6b0f6136adb1c9c7ace6cb1d?utm_campaign=1047&utm_source=git)** | Inglewood, CA, United States | On Site | Dec 01 |
 | **[Arch Insurance Group Inc.](https://insurance.archgroup.com)** | **[Digital Product Management Intern](https://jobright.ai/jobs/info/6b10943447161f4e18f5d462?utm_campaign=1047&utm_source=git)** | Greensboro, NC, United States | Hybrid | Dec 01 |
-| **[Trimble Inc.](https://www.trimble.com/)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aea555a897466e69e31e163?utm_campaign=1047&utm_source=git)** | Westminster, CO, United States | On Site | Dec 01 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6b0f1f6fee8438c63c018c7d?utm_campaign=1047&utm_source=git)** | Westminster, CO, United States | On Site | Dec 01 |
+| **[Trimble Inc.](https://www.trimble.com/)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b0f1f818da39f9dd1b96313?utm_campaign=1047&utm_source=git)** | Westminster, CO, United States | On Site | Dec 01 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aea555a897466e69e31e163?utm_campaign=1047&utm_source=git)** | Westminster, CO, United States | On Site | Dec 01 |
 | **[Digital Factory, Inc.](https://dgtl-factory.com/)** | **[Product Manager - Internship](https://jobright.ai/jobs/info/6b0f46a91878ab7c82034527?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
 | **[MaineHealth](https://mainehealth.org/)** | **[Intern- Business Transformation](https://jobright.ai/jobs/info/6b0f43ed31395938f8c3f8e8?utm_campaign=1047&utm_source=git)** | Westbrook, ME, United States | Hybrid | Dec 01 |
 | **[Hootsuite](https://hootsuite.com)** | **[Co-op/Intern, Product Management - Winter 2027](https://jobright.ai/jobs/info/6b0f41f61878ab7c820341fe?utm_campaign=1047&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 01 |
@@ -102,7 +103,6 @@ For a complete list, click the following sortable link below:
 | **[Amplify](http://www.amplify.com)** | **[Summer 2027: Product Management Intern](https://jobright.ai/jobs/info/6ad66a85950ef68d51839aa2?utm_campaign=1047&utm_source=git)** | United States | Remote | Dec 01 |
 | **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern - Summer 2027](https://jobright.ai/jobs/info/6ad65c0254bbabbab06f74d8?utm_campaign=1047&utm_source=git)** | Downers Grove, IL, United States | On Site | Dec 01 |
 | **[Badger Meter](http://badgermeter.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6af2034d0cb834dad9322115?utm_campaign=1047&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 01 |
-| **[Acumen Consulting](http://www.acumen-corp.com)** | **[Product Development Intern](https://jobright.ai/jobs/info/6b0fb4b25f38f8f66eaa2974?utm_campaign=1047&utm_source=git)** | Miami, FL, United States | On Site | Nov 30 |
 | **[Metropolitan Transportation Authority](https:/mta.info/)** | **[Data Analytics Product Management, Emerging Talent Intern (Summer)](https://jobright.ai/jobs/info/6b0e013f2899ca384738c5fc?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | **[American Modern Insurance Group](https://www.amig.com/)** | **[Long-Term Product Internship](https://jobright.ai/jobs/info/6b0e518ebfbd3c7230fb1a73?utm_campaign=1047&utm_source=git)** | Cincinnati, OH, United States | Hybrid | Nov 30 |
 | **[Salesforce](https://www.salesforce.com)** | **[Summer 2027 Intern - Product Solutions & Strategy: Financial Services](https://jobright.ai/jobs/info/6b0e37467e6652edfa9499b9?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 30 |
@@ -111,8 +111,8 @@ For a complete list, click the following sortable link below:
 | **[Duetti](https://duetti.co)** | **[2027 Summer Internship (MBA) - Product](https://jobright.ai/jobs/info/6afb3dc67f9ead6668e9ff52?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Nov 30 |
 | **[Enterprise](https://www.enterprise.com)** | **[Product Management Internship - Summer 2027](https://jobright.ai/jobs/info/6b0e174f0b5cbee9a01eccfd?utm_campaign=1047&utm_source=git)** | St. Louis, MO, United States | Hybrid | Nov 30 |
 | **[Henkel](http://www.henkel.com)** | **[Product and Application Intern - Summer 2027](https://jobright.ai/jobs/info/6b0df38c2899ca384738bd6e?utm_campaign=1047&utm_source=git)** | Madison Heights, MI, United States | On Site | Nov 30 |
-| ↳ | **[Product Development Intern – Summer 2027](https://jobright.ai/jobs/info/6b0df3ca4ecd54c2a7ecc788?utm_campaign=1047&utm_source=git)** | Rocky Hill, CT, United States | On Site | Nov 30 |
 | ↳ | **[Product Development Intern - Summer 2027](https://jobright.ai/jobs/info/6aa1a20e2f936e4a53dad1dc?utm_campaign=1047&utm_source=git)** | Elgin, IL, United States | On Site | Nov 30 |
+| ↳ | **[Product Development Intern – Summer 2027](https://jobright.ai/jobs/info/6b0df3ca4ecd54c2a7ecc788?utm_campaign=1047&utm_source=git)** | Rocky Hill, CT, United States | On Site | Nov 30 |
 | ↳ | **[Product Development Intern - Summer 2027](https://jobright.ai/jobs/info/6aa49a6d8275e3a211761056?utm_campaign=1047&utm_source=git)** | Mentor, OH, United States | On Site | Nov 30 |
 | **[ServiceNow](http://www.servicenow.com)** | **[Sr Outbound Product Manager Intern (MBA Summer 2027)](https://jobright.ai/jobs/info/6af7b2c8d0eefb7d11b8f055?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Nov 30 |
 | ↳ | **[Sr Inbound Product Manager Intern (MBA Summer 2027)](https://jobright.ai/jobs/info/6af795788242286400646f8c?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Nov 30 |
