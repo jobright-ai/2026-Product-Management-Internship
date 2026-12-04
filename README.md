@@ -57,9 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[AAR](http://aarcorp.com)** | **[Product Line Intern - Electronics](https://jobright.ai/jobs/info/6af5eb7880054650a5e7a130?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 04 |
-| ↳ | **[Product Line Intern - Parts Supply](https://jobright.ai/jobs/info/6af5f99979862a378dcef5b0?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 04 |
+| **[AAR](http://aarcorp.com)** | **[Product Line Intern - Parts Supply](https://jobright.ai/jobs/info/6af5f99979862a378dcef5b0?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 04 |
 | ↳ | **[Product Line Intern - Parts Supply](https://jobright.ai/jobs/info/6af5eb7780054650a5e7a12f?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 04 |
+| ↳ | **[Product Line Intern - Electronics](https://jobright.ai/jobs/info/6af5eb7880054650a5e7a130?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 04 |
 | **[ZS](https://www.zs.com/)** | **[Senior Associate, Digital Products - Intern](https://jobright.ai/jobs/info/6b12e21a27e95e21ac7148da?utm_campaign=1047&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 04 |
 | **[Rubrik](http://rubrik.com)** | **[Product Growth Intern (MBA), Summer 2027](https://jobright.ai/jobs/info/6abe69ab064da25272e0076b?utm_campaign=1047&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 04 |
 | **[Chick-fil-A Supply](https://www.cfa-supply.com)** | **[Digital Transformation & Technology Business Analyst Intern, Summer 2027](https://jobright.ai/jobs/info/6b12ca6727e95e21ac713791?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 04 |
@@ -86,17 +86,17 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Data Science Intern (TikTok Product) - 2027 Summer](https://jobright.ai/jobs/info/6a7284f8ee751e0c793493e5?utm_campaign=1047&utm_source=git)** | San Jose | On Site | Dec 03 |
 | ↳ | **[Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer (MBA)](https://jobright.ai/jobs/info/6a73f27132ebbc14ffb516e4?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | On Site | Dec 03 |
 | ↳ | **[Product Solutions and Operations - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://jobright.ai/jobs/info/6a7ed1bbb56bea5779c073cc?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[AI Product Manager Intern (TikTok-Product-Social) - 2027 Summer](https://jobright.ai/jobs/info/6a9b7e829c24314c35f99623?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Product Manager Intern (Signal and Identity Product) - 2027 Summer](https://jobright.ai/jobs/info/6a7c2fc8a346cb6c8d5ed2d0?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| ↳ | **[AI Product Manager Intern (TikTok-Product-Social) - 2027 Summer](https://jobright.ai/jobs/info/6a9b7e829c24314c35f99623?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Product Operations Intern (SoundOn) - 2027 Start](https://jobright.ai/jobs/info/6aeeaa1f8022f8ddd319b264?utm_campaign=1047&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
-| ↳ | **[POI Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6aed9158bd2f33eea72d2b31?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Product Manager Intern (Scaled Growth) - 2027 Summer](https://jobright.ai/jobs/info/6a7ed2afe2030208f276aafe?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Product Manager Intern (Content and Services) - 2027 Summer](https://jobright.ai/jobs/info/6a7ed2e1179e4f7b7e8d8afe?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| ↳ | **[POI Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6aed9158bd2f33eea72d2b31?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Product Manager Intern (PGC) - 2027 Summer](https://jobright.ai/jobs/info/6a8ce2c3d34f700f87fd30a1?utm_campaign=1047&utm_source=git)** | Los Angeles, United States | On Site | Dec 03 |
+| ↳ | **[Product Manager Intern (Content and Services) - 2027 Summer](https://jobright.ai/jobs/info/6a7ed2e1179e4f7b7e8d8afe?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Product Manager Intern (PGC) - 2027 Summer](https://jobright.ai/jobs/info/6a8ce2d11d96e6541c8c3612?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Product Solutions and Operations Intern (Commerce Ads) - 2027 Summer](https://jobright.ai/jobs/info/6a7ed2b8e51a1e18a240f201?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
-| ↳ | **[Product Operations Intern (PGC) - 2027 Summer](https://jobright.ai/jobs/info/6a8ec0f0382b237ac80c2b7f?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6aee71edd20350c7a507d5b0?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
+| ↳ | **[Product Operations Intern (PGC) - 2027 Summer](https://jobright.ai/jobs/info/6a8ec0f0382b237ac80c2b7f?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 03 |
 | ↳ | **[Product Manager Intern (Ads Interface and Platform) - 2027 Summer](https://jobright.ai/jobs/info/6a7c2fcfd77e8156a8e3155f?utm_campaign=1047&utm_source=git)** | Seattle | On Site | Dec 03 |
 | ↳ | **[Product Operations Intern (TikTok Shop Apps and API) - 2027 Summer](https://jobright.ai/jobs/info/6a7d10d4a346cb6c8d5f18ab?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | On Site | Dec 03 |
 | ↳ | **[Product Solutions and Operations - Project Intern (Global Monetization Product and Technology) - 2027 Start](https://jobright.ai/jobs/info/6ae51b38c3139b475b5b8d8e?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
@@ -113,7 +113,7 @@ For a complete list, click the following sortable link below:
 | **[SageSure](https://www.sagesure.com)** | **[Software Product Management Intern](https://jobright.ai/jobs/info/6b11c98da7230599b17dc46c?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | Remote | Dec 03 |
 | ↳ | **[Data Science Product Analyst Intern](https://jobright.ai/jobs/info/6b11c96c1ea92104b5f859e2?utm_campaign=1047&utm_source=git)** | Fairfield, CA, United States | On Site | Dec 03 |
 | **[TE Connectivity](http://www.te.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b11c43e1ea92104b5f856ae?utm_campaign=1047&utm_source=git)** | Middletown, PA, United States | On Site | Dec 03 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Technical Product Analyst)](https://jobright.ai/jobs/info/6aa17958dbc0e60e37e11709?utm_campaign=1047&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 03 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Technical Product Analyst)](https://jobright.ai/jobs/info/6aa17f1f2f936e4a53dabea9?utm_campaign=1047&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 03 |
 | ↳ | **[Summer Associate Internship (Product Strategist/Business Analyst)](https://jobright.ai/jobs/info/6aa168470ffb3d4fea6b4906?utm_campaign=1047&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 03 |
 | **[Selective Insurance](https://www.selective.com/)** | **[Commercial Lines Product Summer Internship – Short Hills, NJ or Hartford, CT (Hybrid)](https://jobright.ai/jobs/info/6a9f949c352f093fc756ead0?utm_campaign=1047&utm_source=git)** | Hartford, CT, United States | Hybrid | Dec 03 |
 | **[SAP](https://www.sap.com)** | **[SAP iXp Intern - Product Management, Agile Delivery & PI Planning [Newtown Square, PA]](https://jobright.ai/jobs/info/6af7e7b9cb5a5d4a77fc8fd3?utm_campaign=1047&utm_source=git)** | Newtown Square, Pennsylvania, United States | Hybrid | Dec 03 |
