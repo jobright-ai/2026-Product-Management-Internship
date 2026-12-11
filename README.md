@@ -57,9 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98e63dbb1f8967cee7a8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6aac67da2e757fcb5c8b56d0?utm_campaign=1047&utm_source=git)** | Paso Robles, CA, United States | On Site | Dec 11 |
+| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98bf3dbb1f8967cee786?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Teradata](https://www.teradata.com)** | **[AI Studio Product Manager Intern](https://jobright.ai/jobs/info/6b03be603482807223d85075?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 11 |
 | **[Lucid Motors](http://lucidmotors.com)** | **[Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://jobright.ai/jobs/info/6b1b3f5562673928271bd1bb?utm_campaign=1047&utm_source=git)** | Newark, CA, United States | On Site | Dec 10 |
 | **[T-Mobile](https://www.t-mobile.com)** | **[Summer 2027 Product Owner Internship](https://jobright.ai/jobs/info/6b18a27ba54f2b9c74e69251?utm_campaign=1047&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 10 |
@@ -102,7 +103,6 @@ For a complete list, click the following sortable link below:
 | **[Businessolver](https://www.businessolver.com)** | **[Product Manager Internship, Accounting Majors  (Remote)](https://jobright.ai/jobs/info/6b1b727dfbb32daf57ac4a41?utm_campaign=1047&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Twelve](https://twelvenyc.com)** | **[Product Intern, Retail Kitting](https://jobright.ai/jobs/info/6b1b6c57e958dcd034889d3f?utm_campaign=1047&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 09 |
 | **[Sallie Mae](https://www.salliemae.com)** | **[College Intern - Product Management Student Lending](https://jobright.ai/jobs/info/6b1b639d1cfd1407e7fe2b7d?utm_campaign=1047&utm_source=git)** | Newark, DE, United States | Hybrid | Dec 09 |
-| **[Optimum](https://www.optimum.com/)** | **[Intern - Product Management B2B Broadband Services](https://jobright.ai/jobs/info/6b1bcc86959ce4f699bf8c69?utm_campaign=1047&utm_source=git)** | Long Island City, NY, United States | On Site | Dec 09 |
 | **[RPIA Capital Management](https://www.rpia.ca)** | **[Intern, National Accounts & Product Strategy](https://jobright.ai/jobs/info/6b0ee290b92357529f91e99c?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 09 |
 | **[Twelve](https://twelvenyc.com)** | **[Product Intern, Retail Kitting](https://jobright.ai/jobs/info/6b1b2e591cfd1407e7fe13ba?utm_campaign=1047&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 09 |
 | **[apexanalytix](https://www.apexanalytix.com)** | **[Product Management (DevOps) Intern - Summer 2027](https://jobright.ai/jobs/info/6afcc6712ac165125e4cc701?utm_campaign=1047&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 09 |
@@ -147,8 +147,8 @@ For a complete list, click the following sortable link below:
 | **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6aabfca03e3ce93970c7b024?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 07 |
 | **[C3 AI](https://c3.ai)** | **[AI Product Manager - MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6abffe48372c01f6cd72a001?utm_campaign=1047&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 07 |
 | **[Vertiv](https://www.Vertiv.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6a8cb5a225fc4e7ae3dba124?utm_campaign=1047&utm_source=git)** | Delaware, OH, United States | On Site | Dec 07 |
-| **[Lennox](http://www.lennox.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b0ef642b92357529f91f571?utm_campaign=1047&utm_source=git)** | Richardson, TX, United States | On Site | Dec 07 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6b11bc6b3e3468f6f3dbaa04?utm_campaign=1047&utm_source=git)** | Columbia, SC, United States | On Site | Dec 07 |
+| **[Lennox](http://www.lennox.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b11bc6b3e3468f6f3dbaa04?utm_campaign=1047&utm_source=git)** | Columbia, SC, United States | On Site | Dec 07 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6b0ef642b92357529f91f571?utm_campaign=1047&utm_source=git)** | Richardson, TX, United States | On Site | Dec 07 |
 | **[Philips](https://www.philips.com)** | **[Intern – Upstream Product Management (MBA / PhD) – Bedford, MA – Summer 2027](https://jobright.ai/jobs/info/6af9f694f015f35e7418e543?utm_campaign=1047&utm_source=git)** | Bedford, MA, United States | On Site | Dec 07 |
 | **[Midwest BankCentre](http://www.midwestbankcentre.com)** | **[Summer Internship Program - Digital Product Management and Analytics Intern](https://jobright.ai/jobs/info/6b172204bacfefb9f725cb52?utm_campaign=1047&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 06 |
 | **[CoStar Group](http://www.costargroup.com/)** | **[Product Intern - Richmond, VA (Summer 2027)](https://jobright.ai/jobs/info/6b16d71b1b008128d0cd2cda?utm_campaign=1047&utm_source=git)** | Richmond, VA, United States | Hybrid | Dec 06 |
