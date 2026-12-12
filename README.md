@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[C3 AI](https://c3.ai)** | **[AI Product Manager - MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6abffe48372c01f6cd72a001?utm_campaign=1047&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 12 |
+| **[iCapital](https://icapital.com)** | **[Product Management - Summer 2027 Intern](https://jobright.ai/jobs/info/6b0090050f536e0ba7275100?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Vertiv](https://www.Vertiv.com)** | **[Energy Storage Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac95b426355f8776ff18c58?utm_campaign=1047&utm_source=git)** | Delaware, OH, United States | On Site | Dec 12 |
 | **[Intuit](https://www.intuit.com)** | **[Summer 2027 Product Manager Intern](https://jobright.ai/jobs/info/6aa827992ed333b4ea5cda4f?utm_campaign=1047&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 12 |
 | **[Danaher](https://www.danaher.com)** | **[Product Management & Marketing Intern (Summer 2027 Intern)](https://jobright.ai/jobs/info/6ab2bbce326574570a002c95?utm_campaign=1047&utm_source=git)** | Logan, UT, United States | On Site | Dec 12 |
@@ -89,8 +91,8 @@ For a complete list, click the following sortable link below:
 | **[International](https://www.international.com)** | **[Product Reliability Intern](https://jobright.ai/jobs/info/6b1a174935e133e07b9c0cca?utm_campaign=1047&utm_source=git)** | Lisle, IL, United States | On Site | Dec 11 |
 | **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Product Development, Intern](https://jobright.ai/jobs/info/6af8581a34e2d29dcb754016?utm_campaign=1047&utm_source=git)** | Hunt Valley, MD, United States | Hybrid | Dec 11 |
 | **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6aac67da2e757fcb5c8b56d0?utm_campaign=1047&utm_source=git)** | Paso Robles, CA, United States | On Site | Dec 11 |
-| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98e63dbb1f8967cee7a8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98bf3dbb1f8967cee786?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Teradata](https://www.teradata.com)** | **[AI Studio Product Manager Intern](https://jobright.ai/jobs/info/6aff8bce6f4ca73dfeb456b0?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 11 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern – CMBU Product Management](https://jobright.ai/jobs/info/6b1a177a04b7a4c0cd6a2a3d?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 11 |
@@ -148,13 +150,11 @@ For a complete list, click the following sortable link below:
 | **[NVIDIA](https://www.nvidia.com)** | **[Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027](https://jobright.ai/jobs/info/6b1844ce125a56f8b6ca14cc?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 08 |
 | **[RaceTrac](http://www.racetrac.com/)** | **[Category Management Intern](https://jobright.ai/jobs/info/6b1a14ae488581ad6430dded?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 08 |
 | **[Constellation Brands New Zealand & Australia](https://www.constellationnz.com/)** | **[Intern, Sales Enablement Product Management](https://jobright.ai/jobs/info/6b1b8b14fbb32daf57ac5251?utm_campaign=1047&utm_source=git)** | Rochester, NY, United States | On Site | Dec 08 |
-| **[Henkel](http://www.henkel.com)** | **[Product Development Intern - Summer 2027](https://jobright.ai/jobs/info/6aa49a6d8275e3a211761056?utm_campaign=1047&utm_source=git)** | Mentor, OH, United States | On Site | Dec 08 |
+| **[Henkel](http://www.henkel.com)** | **[Product Development Intern - Summer 2027](https://jobright.ai/jobs/info/6aa1a20e2f936e4a53dad1dc?utm_campaign=1047&utm_source=git)** | Elgin, IL, United States | On Site | Dec 08 |
+| ↳ | **[Product Development Intern - Summer 2027](https://jobright.ai/jobs/info/6aa49a6d8275e3a211761056?utm_campaign=1047&utm_source=git)** | Mentor, OH, United States | On Site | Dec 08 |
 | ↳ | **[Product Development Intern – Summer 2027](https://jobright.ai/jobs/info/6b0df3ca4ecd54c2a7ecc788?utm_campaign=1047&utm_source=git)** | Rocky Hill, CT, United States | On Site | Dec 08 |
-| ↳ | **[Product Development Intern - Summer 2027](https://jobright.ai/jobs/info/6aa1a20e2f936e4a53dad1dc?utm_campaign=1047&utm_source=git)** | Elgin, IL, United States | On Site | Dec 08 |
 | **[FieldPulse](https://www.fieldpulse.com/)** | **[AI Product Manager Internship](https://jobright.ai/jobs/info/6b182fd1f28a70c909496038?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 08 |
 | **[RAVE Aerospace](https://rave.aero)** | **[Intern - Product Management](https://jobright.ai/jobs/info/6b186bb12577beec1bc16ece?utm_campaign=1047&utm_source=git)** | Brea, CA, United States | On Site | Dec 08 |
 | **[Henkel](http://www.henkel.com)** | **[Product development Intern - Summer/Fall 2027](https://jobright.ai/jobs/info/6b1863c56e492f1d10aa8f1a?utm_campaign=1047&utm_source=git)** | Chanhassen, MN, United States | On Site | Dec 08 |
 | **[Fanatics](http://www.fanaticsinc.com)** | **[Summer 2027 Internship - Product Intern](https://jobright.ai/jobs/info/6af9ae589501ee962015ef02?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | On Site | Dec 08 |
-| ↳ | **[Summer 2027 Internship - Product Management Intern](https://jobright.ai/jobs/info/6af9ae5df015f35e7418dc15?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | On Site | Dec 08 |
-| ↳ | **[Summer 2027 Internship - Product Management Intern, Card Tech](https://jobright.ai/jobs/info/6b05a0002cb8a4d8561c534f?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
