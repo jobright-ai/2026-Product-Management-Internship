@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Texas Gas Transmission](http://www.txgt.com)** | **[Innovation & Product Management Intern](https://jobright.ai/jobs/info/6b2057fbcc9b43b09beb5115?utm_campaign=1047&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
 | **[Dell Technologies](https://www.dell.com)** | **[ISG Product Management Graduate Internship](https://jobright.ai/jobs/info/6b1c9f1c75a7562d0085da8f?utm_campaign=1047&utm_source=git)** | Round Rock, TX, United States | On Site | Dec 14 |
 | **[ProCogia](http://procogia.com/)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b203c1ccc9b43b09beb46eb?utm_campaign=1047&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[2027 Summer Internship: Product Management Intern](https://jobright.ai/jobs/info/6b203a300f54700d3388e032?utm_campaign=1047&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
@@ -64,6 +65,7 @@ For a complete list, click the following sortable link below:
 | **[United Educators](https://www.ue.org/)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b202416999440b862fdad03?utm_campaign=1047&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 14 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - Product Management Intern](https://jobright.ai/jobs/info/6b2016c8e8907145b65b4ef9?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CDO, Product Management Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b20000be8907145b65b4950?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
+| **[CNH](http://www.cnhindustrial.com)** | **[Product Cost Specialist Intern](https://jobright.ai/jobs/info/6b0071cd3a9a0230ab02739d?utm_campaign=1047&utm_source=git)** | Oak Brook, IL, United States | On Site | Dec 14 |
 | **[Sage](http://www.sage.com)** | **[Technical Product Manager Intern - San Jose](https://jobright.ai/jobs/info/6b1fec2b999440b862fd9e8a?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 14 |
 | **[ByteDance](http://bytedance.com)** | **[Product Management Project Intern (Global Payment) - 2027 Start](https://jobright.ai/jobs/info/6b1fe40ca3e8a71b2c7ddc33?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[General Motors](https://www.gm.com)** | **[2027 Summer Intern - Digital Product: Product Management (MBA)](https://jobright.ai/jobs/info/6aad7a803dbb1f8967cedb27?utm_campaign=1047&utm_source=git)** | Warren, MI, United States | Hybrid | Dec 14 |
@@ -86,7 +88,7 @@ For a complete list, click the following sortable link below:
 | **[Jewelers Mutual Group](https://www.jewelersmutual.com/)** | **[Behavioral Analytics Intern - Summer of 2027](https://jobright.ai/jobs/info/6ae50147eab1f9673097ee2a?utm_campaign=1047&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 13 |
 | **[C3 AI](https://c3.ai)** | **[AI Product Manager - MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac0006d372c01f6cd72a0cf?utm_campaign=1047&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 12 |
 | **[Aspen Technology](http://www.aspentech.com)** | **[Product Owner Intern — Product Management  - Summer 2027](https://jobright.ai/jobs/info/6aaaeb558e1bf0f764af74a7?utm_campaign=1047&utm_source=git)** | Bedford, MA, United States | Hybrid | Dec 12 |
-| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6a8e09b2581f2d7bfdfeabcc?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 12 |
+| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6ab6caf8d7fde2c08ec8979f?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 12 |
 | **[iCapital](https://icapital.com)** | **[Product Management - Summer 2027 Intern](https://jobright.ai/jobs/info/6b0090050f536e0ba7275100?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Vertiv](https://www.Vertiv.com)** | **[Energy Storage Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac95b426355f8776ff18c58?utm_campaign=1047&utm_source=git)** | Delaware, OH, United States | On Site | Dec 12 |
 | **[Intuit](https://www.intuit.com)** | **[Summer 2027 Product Manager Intern](https://jobright.ai/jobs/info/6aa827992ed333b4ea5cda4f?utm_campaign=1047&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 12 |
@@ -116,9 +118,9 @@ For a complete list, click the following sortable link below:
 | **[International](https://www.international.com)** | **[Product Reliability Intern](https://jobright.ai/jobs/info/6b1a174935e133e07b9c0cca?utm_campaign=1047&utm_source=git)** | Lisle, IL, United States | On Site | Dec 11 |
 | **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Product Development, Intern](https://jobright.ai/jobs/info/6af8581a34e2d29dcb754016?utm_campaign=1047&utm_source=git)** | Hunt Valley, MD, United States | Hybrid | Dec 11 |
 | **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6aac67da2e757fcb5c8b56d0?utm_campaign=1047&utm_source=git)** | Paso Robles, CA, United States | On Site | Dec 11 |
-| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98bf3dbb1f8967cee786?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98e63dbb1f8967cee7a8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Teradata](https://www.teradata.com)** | **[AI Studio Product Manager Intern](https://jobright.ai/jobs/info/6aff8bce6f4ca73dfeb456b0?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 11 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern – CMBU Product Management](https://jobright.ai/jobs/info/6b1a177a04b7a4c0cd6a2a3d?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 11 |
 | **[UMB Bank](https://www.umb.com/)** | **[Data Product Management Intern](https://jobright.ai/jobs/info/6b1af60c1cfd1407e7fdf6c6?utm_campaign=1047&utm_source=git)** | Kansas City, MO, United States | Hybrid | Dec 10 |
@@ -135,7 +137,6 @@ For a complete list, click the following sortable link below:
 | **[Danaher](https://www.danaher.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b1afb674bab701e690ca698?utm_campaign=1047&utm_source=git)** | Logan, UT, United States | On Site | Dec 10 |
 | **[Zebra Technologies](https://www.zebra.com)** | **[2027 Summer Internship (US) - Product Management, Advanced Data Capture](https://jobright.ai/jobs/info/6b1b01cc62673928271bb6f9?utm_campaign=1047&utm_source=git)** | Holtsville, NY, United States | Hybrid | Dec 10 |
 | **[AAR](http://aarcorp.com)** | **[Product Line Intern - Electronics](https://jobright.ai/jobs/info/6af5f99a79862a378dcef5b1?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
-| **[CNH](http://www.cnhindustrial.com)** | **[Product Cost Specialist Intern](https://jobright.ai/jobs/info/6b0071cd3a9a0230ab02739d?utm_campaign=1047&utm_source=git)** | Oak Brook, IL, United States | On Site | Dec 10 |
 | **[Tetra Pak](http://www.tetrapak.com)** | **[IT Product Development Intern](https://jobright.ai/jobs/info/6b1ae9708bc4b81ca059d7eb?utm_campaign=1047&utm_source=git)** | Denton, TX, United States | Hybrid | Dec 10 |
 | **[Cardinal Health](https://www.cardinalhealth.com)** | **[Category Management Internship (Summer 2027)](https://jobright.ai/jobs/info/6ac57451372c01f6cd739d28?utm_campaign=1047&utm_source=git)** | Dublin, OH, United States | On Site | Dec 10 |
 | **[CNH](http://www.cnhindustrial.com)** | **[Product Management Associate, Parts Intern](https://jobright.ai/jobs/info/6b0aa7a55f0c27a3a3ceebe4?utm_campaign=1047&utm_source=git)** | Racine, WI, United States | On Site | Dec 10 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Seaman Corporation](http://www.seamancorp.com/)** | **[Product Management & Pricing Intern](https://jobright.ai/jobs/info/6b1a0e8d75b6738bbb62d24a?utm_campaign=1047&utm_source=git)** | Wooster, OH, United States | On Site | Dec 09 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern – CMBU Product Management](https://jobright.ai/jobs/info/6b175f0fd3076a5cf9a9c0de?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 09 |
 | **[Delta Air Lines](https://www.delta.com)** | **[Co-op, Operations Customer Center (OCC) Product Management (Summer 2027)](https://jobright.ai/jobs/info/6b188d349ba6f7c1231d674b?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 09 |
-| **[Randa Apparel & Accessories](http://www.randa.net)** | **[Apparel Sourcing Intern - Dallas](https://jobright.ai/jobs/info/6b1af5988bc4b81ca059dfac?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
