@@ -57,11 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Boardwalk Pipelines](https://bwpipelines.com)** | **[Innovation & Product Management Intern](https://jobright.ai/jobs/info/6b2020f2b60c288f0739b469?utm_campaign=1047&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
+| **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Digital Product Management - Undergrad Internship - Summer 2027](https://jobright.ai/jobs/info/6aa863d72ed333b4ea5cf374?utm_campaign=1047&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 14 |
 | **[Texas Gas Transmission](http://www.txgt.com)** | **[Innovation & Product Management Intern](https://jobright.ai/jobs/info/6b2057fbcc9b43b09beb5115?utm_campaign=1047&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
 | **[Dell Technologies](https://www.dell.com)** | **[ISG Product Management Graduate Internship](https://jobright.ai/jobs/info/6b1c9f1c75a7562d0085da8f?utm_campaign=1047&utm_source=git)** | Round Rock, TX, United States | On Site | Dec 14 |
 | **[ProCogia](http://procogia.com/)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b203c1ccc9b43b09beb46eb?utm_campaign=1047&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[2027 Summer Internship: Product Management Intern](https://jobright.ai/jobs/info/6b203a300f54700d3388e032?utm_campaign=1047&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
-| **[Centene Corporation](http://centene.com)** | **[2027 Product Analyst Intern, Quality Data Hub (Undergraduate)](https://jobright.ai/jobs/info/6b2029768c0267a494462db6?utm_campaign=1047&utm_source=git)** | Missouri, United States | Remote | Dec 14 |
 | **[United Educators](https://www.ue.org/)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b202416999440b862fdad03?utm_campaign=1047&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 14 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - Product Management Intern](https://jobright.ai/jobs/info/6b2016c8e8907145b65b4ef9?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer - CDO, Product Management Analyst Intern (4 Months)](https://jobright.ai/jobs/info/6b20000be8907145b65b4950?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
@@ -73,7 +74,6 @@ For a complete list, click the following sortable link below:
 | **[Qualcomm](http://www.qualcomm.com)** | **[Product Management Internship - Summer 2027](https://jobright.ai/jobs/info/6aad86ee6956574eac8b6403?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
 | **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b2048e30f54700d3388e4b9?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e13de327d3e210d4ed8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
-| **[Boardwalk Pipelines](https://bwpipelines.com)** | **[Innovation & Product Management Intern](https://jobright.ai/jobs/info/6b2020f2b60c288f0739b469?utm_campaign=1047&utm_source=git)** | Houston, TX, United States | On Site | Dec 13 |
 | **[Sage](http://www.sage.com)** | **[Technical Product Manager Intern - San Jose](https://jobright.ai/jobs/info/6b2006b50f54700d3388ce58?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 13 |
 | **[Momentive](https://www.momentive.com/)** | **[Summer 2027 Product Management Intern](https://jobright.ai/jobs/info/6b20236de336e7f922a2b6d5?utm_campaign=1047&utm_source=git)** | Friendly, WV, United States | On Site | Dec 13 |
 | **[Coach](https://uk.coach.com)** | **[2027 Product Management Intern](https://jobright.ai/jobs/info/6b201faccc9b43b09beb3d1f?utm_campaign=1047&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 13 |
@@ -118,8 +118,8 @@ For a complete list, click the following sortable link below:
 | **[International](https://www.international.com)** | **[Product Reliability Intern](https://jobright.ai/jobs/info/6b1a174935e133e07b9c0cca?utm_campaign=1047&utm_source=git)** | Lisle, IL, United States | On Site | Dec 11 |
 | **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Product Development, Intern](https://jobright.ai/jobs/info/6af8581a34e2d29dcb754016?utm_campaign=1047&utm_source=git)** | Hunt Valley, MD, United States | Hybrid | Dec 11 |
 | **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6aac67da2e757fcb5c8b56d0?utm_campaign=1047&utm_source=git)** | Paso Robles, CA, United States | On Site | Dec 11 |
-| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98e63dbb1f8967cee7a8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98e63dbb1f8967cee7a8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Teradata](https://www.teradata.com)** | **[AI Studio Product Manager Intern](https://jobright.ai/jobs/info/6aff8bce6f4ca73dfeb456b0?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 11 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern – CMBU Product Management](https://jobright.ai/jobs/info/6b1a177a04b7a4c0cd6a2a3d?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 11 |
