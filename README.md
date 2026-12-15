@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[PGP Title](https://www.pgptitle.com)** | **[Product Strategy Intern Summer 2027 (PGP Title)](https://jobright.ai/jobs/info/6b212102232bf49fe2e6f715?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | Hybrid | Dec 15 |
+| **[Michael Foods](http://michaelfoods.com)** | **[Product Development Intern](https://jobright.ai/jobs/info/6b04a3bc7fd2e33bde095ef5?utm_campaign=1047&utm_source=git)** | Gaylord, MN, United States | On Site | Dec 15 |
 | **[Hightower](https://hightoweraccess.com)** | **[Advisor Products and Enablement Internship](https://jobright.ai/jobs/info/6b04c5b37fd2e33bde0975c1?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 15 |
 | **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e13de327d3e210d4ed8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
 | **[PulteGroup](http://www.pultegroupinc.com)** | **[Product Strategy Intern Summer 2027 (PGP Title)](https://jobright.ai/jobs/info/6b210e141622c669628f7d5e?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | Hybrid | Dec 14 |
@@ -95,7 +96,7 @@ For a complete list, click the following sortable link below:
 | **[Jewelers Mutual Group](https://www.jewelersmutual.com/)** | **[Behavioral Analytics Intern - Summer of 2027](https://jobright.ai/jobs/info/6ae50147eab1f9673097ee2a?utm_campaign=1047&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 13 |
 | **[C3 AI](https://c3.ai)** | **[AI Product Manager - MBA Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac0006d372c01f6cd72a0cf?utm_campaign=1047&utm_source=git)** | Redwood City, CA, United States | On Site | Dec 12 |
 | **[Aspen Technology](http://www.aspentech.com)** | **[Product Owner Intern — Product Management  - Summer 2027](https://jobright.ai/jobs/info/6aaaeb558e1bf0f764af74a7?utm_campaign=1047&utm_source=git)** | Bedford, MA, United States | Hybrid | Dec 12 |
-| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6b16e3019f42096f7bd8ffcf?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 12 |
+| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6a8e09b2581f2d7bfdfeabcc?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 12 |
 | **[iCapital](https://icapital.com)** | **[Product Management - Summer 2027 Intern](https://jobright.ai/jobs/info/6b0090050f536e0ba7275100?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Vertiv](https://www.Vertiv.com)** | **[Energy Storage Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac95b426355f8776ff18c58?utm_campaign=1047&utm_source=git)** | Delaware, OH, United States | On Site | Dec 12 |
 | **[Intuit](https://www.intuit.com)** | **[Summer 2027 Product Manager Intern](https://jobright.ai/jobs/info/6aa827992ed333b4ea5cda4f?utm_campaign=1047&utm_source=git)** | Mountain View, CA, United States | Hybrid | Dec 12 |
@@ -126,9 +127,9 @@ For a complete list, click the following sortable link below:
 | **[International](https://www.international.com)** | **[Product Reliability Intern](https://jobright.ai/jobs/info/6b1a174935e133e07b9c0cca?utm_campaign=1047&utm_source=git)** | Lisle, IL, United States | On Site | Dec 11 |
 | **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Product Development, Intern](https://jobright.ai/jobs/info/6af8581a34e2d29dcb754016?utm_campaign=1047&utm_source=git)** | Hunt Valley, MD, United States | Hybrid | Dec 11 |
 | **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6aac67da2e757fcb5c8b56d0?utm_campaign=1047&utm_source=git)** | Paso Robles, CA, United States | On Site | Dec 11 |
-| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98bf3dbb1f8967cee786?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Teradata](https://www.teradata.com)** | **[AI Studio Product Manager Intern](https://jobright.ai/jobs/info/6aff8bce6f4ca73dfeb456b0?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 11 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern – CMBU Product Management](https://jobright.ai/jobs/info/6b1a177a04b7a4c0cd6a2a3d?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 11 |
 | **[UMB Bank](https://www.umb.com/)** | **[Data Product Management Intern](https://jobright.ai/jobs/info/6b1af60c1cfd1407e7fdf6c6?utm_campaign=1047&utm_source=git)** | Kansas City, MO, United States | Hybrid | Dec 10 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Businessolver](https://www.businessolver.com)** | **[Product Manager Internship, Accounting Majors (Remote)](https://jobright.ai/jobs/info/6b1a29edacbb325ef7208102?utm_campaign=1047&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Iridium](http://www.iridium.com)** | **[Product Management (Sales & Marketing) Internship – Summer 2027](https://jobright.ai/jobs/info/6b1a112b35e133e07b9c0a10?utm_campaign=1047&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 09 |
 | **[Stirista](http://www.stirista.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aa85377930bff471a2a6810?utm_campaign=1047&utm_source=git)** | San Antonio, TX, United States | Remote | Dec 09 |
-| **[Aireon LLC](http://www.aireon.com)** | **[Product Management (Sales & Marketing) Internship – Summer 2027](https://jobright.ai/jobs/info/6b1b8321b035ba903038762e?utm_campaign=1047&utm_source=git)** | McLean, VA, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
