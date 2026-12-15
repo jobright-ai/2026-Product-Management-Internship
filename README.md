@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Oscar Health](http://www.hioscar.com)** | **[Technical Product Manager Intern](https://jobright.ai/jobs/info/6b21a9773313803f2057fe24?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
 | **[Akamai Technologies](https://www.akamai.com)** | **[Intern - Product Management](https://jobright.ai/jobs/info/6b219cfd232bf49fe2e73c45?utm_campaign=1047&utm_source=git)** | United States | On Site | Dec 15 |
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - Product Management Intern](https://jobright.ai/jobs/info/6b20142a5db7d5b78193a4dc?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 15 |
 | **[GE Vernova](https://www.gevernova.com)** | **[Product Management Leadership Program - Summer Internship](https://jobright.ai/jobs/info/6b217ec4232bf49fe2e72568?utm_campaign=1047&utm_source=git)** | Schenectady, NY, United States | On Site | Dec 15 |
@@ -78,6 +79,7 @@ For a complete list, click the following sortable link below:
 | **[Docusign](http://www.docusign.com)** | **[Product Manager Intern - Innovation](https://jobright.ai/jobs/info/6b0e2dd94029c9324c3de150?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
 | **[Coach USA](http://www.coachusa.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b20861ea3e8a71b2c7e0f50?utm_campaign=1047&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 14 |
 | **[Arch Insurance Group Inc.](https://insurance.archgroup.com)** | **[Digital Product Management UI/UX Intern](https://jobright.ai/jobs/info/6b203977e336e7f922a2bf1c?utm_campaign=1047&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 14 |
+| **[PulteGroup](http://www.pultegroupinc.com)** | **[Product Strategy Intern Summer 2027 (PGP Title)](https://jobright.ai/jobs/info/6b21a1681622c669628fcb04?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | Hybrid | Dec 14 |
 | **[Boardwalk Pipelines](https://bwpipelines.com)** | **[Innovation & Product Management Intern](https://jobright.ai/jobs/info/6b2020f2b60c288f0739b469?utm_campaign=1047&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
 | **[Lowe's Companies, Inc.](https://www.lowes.com)** | **[Digital Product Management - Undergrad Internship - Summer 2027](https://jobright.ai/jobs/info/6aa863d72ed333b4ea5cf374?utm_campaign=1047&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 14 |
 | **[Texas Gas Transmission](http://www.txgt.com)** | **[Innovation & Product Management Intern](https://jobright.ai/jobs/info/6b2057fbcc9b43b09beb5115?utm_campaign=1047&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
@@ -140,8 +142,8 @@ For a complete list, click the following sortable link below:
 | **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Product Development, Intern](https://jobright.ai/jobs/info/6af8581a34e2d29dcb754016?utm_campaign=1047&utm_source=git)** | Hunt Valley, MD, United States | Hybrid | Dec 11 |
 | **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6aac67da2e757fcb5c8b56d0?utm_campaign=1047&utm_source=git)** | Paso Robles, CA, United States | On Site | Dec 11 |
 | **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98e63dbb1f8967cee7a8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98e63dbb1f8967cee7a8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Teradata](https://www.teradata.com)** | **[AI Studio Product Manager Intern](https://jobright.ai/jobs/info/6aff8bce6f4ca73dfeb456b0?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 11 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern – CMBU Product Management](https://jobright.ai/jobs/info/6b1a177a04b7a4c0cd6a2a3d?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 11 |
 | **[UMB Bank](https://www.umb.com/)** | **[Data Product Management Intern](https://jobright.ai/jobs/info/6b1af60c1cfd1407e7fdf6c6?utm_campaign=1047&utm_source=git)** | Kansas City, MO, United States | Hybrid | Dec 10 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Bradesco Bank](https://bradescobank.com )** | **[Product Management Internship](https://jobright.ai/jobs/info/6b1b35a3c4310730532554e3?utm_campaign=1047&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 10 |
 | **[Mackenzie Investments](https://www.mackenzieinvestments.com/)** | **[Summer Intern 2027 - Product Innovation & Development](https://jobright.ai/jobs/info/6b1b2aaf8bc4b81ca059f9f5?utm_campaign=1047&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 10 |
 | **[AAR](http://aarcorp.com)** | **[Product Line Intern - Electronics](https://jobright.ai/jobs/info/6af5f99a79862a378dcef5b1?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
-| **[Tetra Pak](http://www.tetrapak.com)** | **[IT Product Development Intern](https://jobright.ai/jobs/info/6b1ae9708bc4b81ca059d7eb?utm_campaign=1047&utm_source=git)** | Denton, TX, United States | Hybrid | Dec 10 |
-| **[Oliver Healthcare Packaging](https://www.oliverhcp.com)** | **[Marketing Intern – Product Management (MBA)](https://jobright.ai/jobs/info/6afdccfc0324c008a17e1153?utm_campaign=1047&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
