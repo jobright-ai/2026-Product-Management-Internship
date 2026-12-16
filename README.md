@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Intuitive](https://www.intuitive.com/)** | **[Product Management MBA Intern](https://jobright.ai/jobs/info/6b05fd930e7eacd1ea6451ff?utm_campaign=1047&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 16 |
 | **[Brooks Running](http://www.brooksrunning.com)** | **[Footwear Product Line Management Intern (Undergraduate)](https://jobright.ai/jobs/info/6b22256993b485be5433d823?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | On Site | Dec 15 |
 | **[ParetoHealth](https://paretohealth.com)** | **[Product Manager Summer Intern](https://jobright.ai/jobs/info/6b21e8597f1a1669054d43a8?utm_campaign=1047&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 15 |
 | **[Centric Brands](https://centricbrands.com)** | **[Production/Product Development Intern - Summer 2027 Internship Program](https://jobright.ai/jobs/info/6b21d6163e9ec7da8310eb2a?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
@@ -113,8 +114,8 @@ For a complete list, click the following sortable link below:
 | **[Momentive](https://www.momentive.com/)** | **[Summer 2027 Product Management Intern](https://jobright.ai/jobs/info/6b20236de336e7f922a2b6d5?utm_campaign=1047&utm_source=git)** | Friendly, WV, United States | On Site | Dec 13 |
 | **[Coach](https://uk.coach.com)** | **[2027 Product Management Intern](https://jobright.ai/jobs/info/6b201faccc9b43b09beb3d1f?utm_campaign=1047&utm_source=git)** | Paramus, NJ, United States | Hybrid | Dec 13 |
 | **[TAIRC](https://www.tairc.com/)** | **[Technical Product Owner](https://jobright.ai/jobs/info/6b1f128cbe37db81c2bcba4f?utm_campaign=1047&utm_source=git)** | Indiana, United States | Remote | Dec 13 |
-| **[SharkNinja](http://www.sharkninja.com)** | **[Product Development, Design & Consumer Insights Co-op Spring Opportunities (Jan-Jun 2027)](https://jobright.ai/jobs/info/6af462531b2c5dcbbcd60bed?utm_campaign=1047&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 13 |
-| ↳ | **[Product Development, Design & Consumer Insights Intern Summer Opportunities (May-Aug 2027)](https://jobright.ai/jobs/info/6af472d13a9a26aee709d537?utm_campaign=1047&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 13 |
+| **[SharkNinja](http://www.sharkninja.com)** | **[Product Development, Design & Consumer Insights Intern Summer Opportunities (May-Aug 2027)](https://jobright.ai/jobs/info/6af472d13a9a26aee709d537?utm_campaign=1047&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 13 |
+| ↳ | **[Product Development, Design & Consumer Insights Co-op Spring Opportunities (Jan-Jun 2027)](https://jobright.ai/jobs/info/6af462531b2c5dcbbcd60bed?utm_campaign=1047&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 13 |
 | **[Haggar Clothing Co.](http://www.haggar.com)** | **[IT Product/Project Management Intern- Chicago](https://jobright.ai/jobs/info/6b1288aacb4e76ecee64037b?utm_campaign=1047&utm_source=git)** | Rosemont, IL, United States | On Site | Dec 13 |
 | **[Teamworks](http://www.teamworks.com)** | **[Product Management MBA Intern](https://jobright.ai/jobs/info/6ae4b729d7424a2a828e7d52?utm_campaign=1047&utm_source=git)** | United States | Remote | Dec 13 |
 | **[Signify](https://www.signify.com)** | **[Product Management Intern, Cooper Lighting Solutions - Spring 2027](https://jobright.ai/jobs/info/6b0aaec6aaf0c31c7c971fc2?utm_campaign=1047&utm_source=git)** | Aurora, CO, United States | On Site | Dec 13 |
@@ -151,10 +152,9 @@ For a complete list, click the following sortable link below:
 | **[International](https://www.international.com)** | **[Product Reliability Intern](https://jobright.ai/jobs/info/6b1a174935e133e07b9c0cca?utm_campaign=1047&utm_source=git)** | Lisle, IL, United States | On Site | Dec 11 |
 | **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Product Development, Intern](https://jobright.ai/jobs/info/6af8581a34e2d29dcb754016?utm_campaign=1047&utm_source=git)** | Hunt Valley, MD, United States | Hybrid | Dec 11 |
 | **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern (Summer 2027)](https://jobright.ai/jobs/info/6aac67da2e757fcb5c8b56d0?utm_campaign=1047&utm_source=git)** | Paso Robles, CA, United States | On Site | Dec 11 |
-| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98e63dbb1f8967cee7a8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98bf3dbb1f8967cee786?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Teradata](https://www.teradata.com)** | **[AI Studio Product Manager Intern](https://jobright.ai/jobs/info/6aff8bce6f4ca73dfeb456b0?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 11 |
 | **[Micron Technology](http://www.micron.com)** | **[Intern – CMBU Product Management](https://jobright.ai/jobs/info/6b1a177a04b7a4c0cd6a2a3d?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 11 |
-| **[UMB Bank](https://www.umb.com/)** | **[Data Product Management Intern](https://jobright.ai/jobs/info/6b1af60c1cfd1407e7fdf6c6?utm_campaign=1047&utm_source=git)** | Kansas City, MO, United States | Hybrid | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
