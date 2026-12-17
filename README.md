@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[McGraw Hill](http://www.mheducation.com)** | **[Product Operations Intern](https://jobright.ai/jobs/info/6b231267a6f00505d4e65a6b?utm_campaign=1047&utm_source=git)** | United States | Remote | Dec 16 |
 | **[Ulteig](http://ulteig.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b22da681088b4cc18e44858?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Remote | Dec 16 |
 | **[Brightly](https://www.agebrightly.co.nz)** | **[Product Manager Intern 2027](https://jobright.ai/jobs/info/6b22dccda6f00505d4e63b8c?utm_campaign=1047&utm_source=git)** | Miami, FL, United States | Hybrid | Dec 16 |
 | **[Prologis](http://www.prologis.com)** | **[AI Product Management Intern](https://jobright.ai/jobs/info/6ace87a44f3229123da3cc89?utm_campaign=1047&utm_source=git)** | Denver, CO, United States | On Site | Dec 16 |
@@ -70,6 +71,7 @@ For a complete list, click the following sortable link below:
 | **[Holland America Line](http://www.hollandamerica.com/)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6af7959a41166cab7564d460?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 16 |
 | **[GEICO](http://www.geico.com)** | **[Insurance Product & Pricing Internship Program - Analytics Track](https://jobright.ai/jobs/info/6ae9ea5a2b0b1eb5805b4c95?utm_campaign=1047&utm_source=git)** | Bethesda, MD, United States | Hybrid | Dec 16 |
 | **[Intuitive](https://www.intuitive.com/)** | **[Product Management MBA Intern](https://jobright.ai/jobs/info/6b05fd930e7eacd1ea6451ff?utm_campaign=1047&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 16 |
+| **[Siemens Energy](https://www.siemens-energy.com)** | **[Product Management Intern - Summer 2027](https://jobright.ai/jobs/info/6b231203714c4b0694cf1a37?utm_campaign=1047&utm_source=git)** | Orlando, FL, United States | On Site | Dec 15 |
 | **[GALLO](http://www.gallocareers.com)** | **[Cal Color Product Development Internship 2027](https://jobright.ai/jobs/info/6b22e038665b591caac3e00c?utm_campaign=1047&utm_source=git)** | Fresno, CA, United States | On Site | Dec 15 |
 | **[Brooks Running](http://www.brooksrunning.com)** | **[Footwear Product Line Management Intern (Undergraduate)](https://jobright.ai/jobs/info/6b22256993b485be5433d823?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | On Site | Dec 15 |
 | **[ParetoHealth](https://paretohealth.com)** | **[Product Manager Summer Intern](https://jobright.ai/jobs/info/6b21e8597f1a1669054d43a8?utm_campaign=1047&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 15 |
@@ -79,7 +81,7 @@ For a complete list, click the following sortable link below:
 | **[Princess Cruises](http://www.princess.com)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c7f23e9ec7da8310e464?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
 | **[Carnival Corporation](http://carnivalcorp.com)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c1f81622c669628fe240?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
 | **[Holland America Line](http://www.hollandamerica.com/)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c1f27f1a1669054d300c?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
-| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6a8e09b2581f2d7bfdfeabcc?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
+| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6aabfca03e3ce93970c7b024?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
 | **[Helen of Troy](https://www.helenoftroy.com)** | **[Product Development Intern - OXO](https://jobright.ai/jobs/info/6b21c0bb232bf49fe2e7540c?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
 | **[Podium](https://www.podium.com)** | **[Product Intern](https://jobright.ai/jobs/info/6b0f4178e67c242f77940052?utm_campaign=1047&utm_source=git)** | Lehi, UT, United States | On Site | Dec 15 |
 | **[Oscar Health](http://www.hioscar.com)** | **[Technical Product Manager Intern](https://jobright.ai/jobs/info/6b21a9773313803f2057fe24?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
@@ -143,7 +145,6 @@ For a complete list, click the following sortable link below:
 | **[Jewelers Mutual Group](https://www.jewelersmutual.com/)** | **[Product Intern - Summer of 2027](https://jobright.ai/jobs/info/6ac7e40cfcdafb60c6a46795?utm_campaign=1047&utm_source=git)** | Neenah, WI, United States | On Site | Dec 12 |
 | **[Teradata](https://www.teradata.com)** | **[Product Manager Intern - Agentic Developer Platform](https://jobright.ai/jobs/info/6b00e84e2ad6cde5ef24ff18?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | On Site | Dec 12 |
 | ↳ | **[Product Manager Intern - Agentic Developer Platform](https://jobright.ai/jobs/info/6b03be5dba759e898387b91a?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 12 |
-| **[McCormick & Company](http://www.mccormickcorporation.com)** | **[Product Development, Intern](https://jobright.ai/jobs/info/6b20c591b60c288f0739e0c2?utm_campaign=1047&utm_source=git)** | Hunt Valley, MD, United States | Hybrid | Dec 12 |
 | **[Pinterest](https://www.pinterest.com/)** | **[Product Manager Intern 2027 (USA)](https://jobright.ai/jobs/info/6b1c926e90b92e4d0cd57ff1?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 11 |
 | **[Kendra Scott](http://www.kendrascott.com)** | **[Product Development Intern](https://jobright.ai/jobs/info/6b1cb1df49b4975ff6bdfb75?utm_campaign=1047&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
 | **[Tesla](https://www.tesla.com)** | **[Internship, Product Engineer, Applications Engineering (Summer 2027)](https://jobright.ai/jobs/info/6b1c9cc275a7562d0085da05?utm_campaign=1047&utm_source=git)** | Fremont, CA, United States | On Site | Dec 11 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Product Management Tools and Automation Intern](https://jobright.ai/jobs/info/6b0083df3a9a0230ab027f03?utm_campaign=1047&utm_source=git)** | Plano, TX, United States | On Site | Dec 11 |
 | **[Brunswick Corporation](http://www.brunswick.com)** | **[Merucry Marine: Product Management Intern – Parts & Accessories](https://jobright.ai/jobs/info/6a8ddaba47679c68bf5e523d?utm_campaign=1047&utm_source=git)** | Fond du Lac, WI, United States | Hybrid | Dec 11 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Product Management MBA Intern, GenAI Data Strategy - Summer 2027](https://jobright.ai/jobs/info/6b076ff4b624dcc57de7a49a?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 11 |
-| **[Brunswick Corporation](http://www.brunswick.com)** | **[Mercury Marine: Product Management Intern – Oils & Lubricants](https://jobright.ai/jobs/info/6a8daac2cc0cf2706852456b?utm_campaign=1047&utm_source=git)** | Fond du Lac, WI, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
