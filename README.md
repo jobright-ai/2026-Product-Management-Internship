@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ServiceNow](http://www.servicenow.com)** | **[Intern - Associate Inbound Product Manager](https://jobright.ai/jobs/info/6b236265e1324869ae9f9cf2?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | Hybrid | Dec 16 |
 | **[Teradata](https://www.teradata.com)** | **[Product Manager Intern - Agentic Developer Platform](https://jobright.ai/jobs/info/6b03be5dba759e898387b91a?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 16 |
 | **[Chiesi USA, Inc.](http://www.chiesiusa.com)** | **[Intern, Contract & Pricing - Summer 2027](https://jobright.ai/jobs/info/6b233294d650a1260a42b9e3?utm_campaign=1047&utm_source=git)** | Cary, NC, United States | Hybrid | Dec 16 |
 | **[ai.moms™](https://aimoms.ai/)** | **[AI Product & Operations Intern](https://jobright.ai/jobs/info/6b232cac1088b4cc18e47bc3?utm_campaign=1047&utm_source=git)** | NY, United States | Remote | Dec 16 |
@@ -70,7 +71,7 @@ For a complete list, click the following sortable link below:
 | **[Valmont Industries, Inc.](http://www.valmont.com)** | **[Product Analyst Intern (Part Time)](https://jobright.ai/jobs/info/6acd174be7a1d9333210fe9d?utm_campaign=1047&utm_source=git)** | Valley, NE, United States | Remote | Dec 16 |
 | **[IBM](http://www.ibm.com)** | **[AI Foundations - Technical Product Management - Internship 2027](https://jobright.ai/jobs/info/6aea0e1c440b469a1c0a9df3?utm_campaign=1047&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 16 |
 | **[BNP Paribas](https://group.bnpparibas)** | **[Transaction Banking Intern – Product Team – May – August 2027](https://jobright.ai/jobs/info/6aeac26ad22d4c08ec605e56?utm_campaign=1047&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 16 |
-| **[Nikkiso Clean Energy & Industrial Gases](https://nikkisoceig.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b0650b887d3139cb4fa0991?utm_campaign=1047&utm_source=git)** | Huntington Beach, CA, United States | On Site | Dec 16 |
+| **[Nikkiso Clean Energy & Industrial Gases](https://nikkisoceig.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b062a08460ce5352ae3ebf7?utm_campaign=1047&utm_source=git)** | Huntington Beach, CA, United States | On Site | Dec 16 |
 | **[Coinbase](https://www.coinbase.com)** | **[Associate Product Manager Intern](https://jobright.ai/jobs/info/6aa08bdb500b01124c779b73?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 16 |
 | **[ByteDance](http://bytedance.com)** | **[Product Management Project Intern (Global Payment) - 2027 Start](https://jobright.ai/jobs/info/6b22870d714c4b0694cec225?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 16 |
 | **[Holland America Line](http://www.hollandamerica.com/)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6af7959a41166cab7564d460?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 16 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Tesla](https://www.tesla.com)** | **[Internship, Product Engineer, Applications Engineering (Summer 2027)](https://jobright.ai/jobs/info/6b1c9cc275a7562d0085da05?utm_campaign=1047&utm_source=git)** | Fremont, CA, United States | On Site | Dec 11 |
 | **[The Walt Disney Company](https://thewaltdisneycompany.com)** | **[Technical Product Management Intern, Summer 2027 Disney Experiences Orlando,  Florida Dec. 12, 2026](https://jobright.ai/jobs/info/6b1c976c2e69ff207dfbc43e?utm_campaign=1047&utm_source=git)** | Orlando, FL, United States | On Site | Dec 11 |
 | ↳ | **[Product Management Intern, Summer 2027 Disney Experiences Orlando,  Florida / Celebration,  Florida Dec. 11, 2026](https://jobright.ai/jobs/info/6b1c7c268765b02ed79b7886?utm_campaign=1047&utm_source=git)** | Orlando, FL, United States | On Site | Dec 11 |
-| **[McClatchy Media](https://www.mcclatchy.com/)** | **[Product Innovation - Intern](https://jobright.ai/jobs/info/6b1c5b36be37db81c2bc7be4?utm_campaign=1047&utm_source=git)** | United States | Remote | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
