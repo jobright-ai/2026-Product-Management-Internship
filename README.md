@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Teradata](https://www.teradata.com)** | **[Product Manager Intern - Agentic Developer Platform](https://jobright.ai/jobs/info/6b03be5dba759e898387b91a?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 16 |
 | **[Chiesi USA, Inc.](http://www.chiesiusa.com)** | **[Intern, Contract & Pricing - Summer 2027](https://jobright.ai/jobs/info/6b233294d650a1260a42b9e3?utm_campaign=1047&utm_source=git)** | Cary, NC, United States | Hybrid | Dec 16 |
 | **[ai.moms™](https://aimoms.ai/)** | **[AI Product & Operations Intern](https://jobright.ai/jobs/info/6b232cac1088b4cc18e47bc3?utm_campaign=1047&utm_source=git)** | NY, United States | Remote | Dec 16 |
 | **[GALLO](http://www.gallocareers.com)** | **[Cal Color Product Development Internship 2027](https://jobright.ai/jobs/info/6b22e038665b591caac3e00c?utm_campaign=1047&utm_source=git)** | Fresno, CA, United States | On Site | Dec 16 |
@@ -86,7 +87,7 @@ For a complete list, click the following sortable link below:
 | **[Princess Cruises](http://www.princess.com)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c7f23e9ec7da8310e464?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
 | **[Carnival Corporation](http://carnivalcorp.com)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c1f81622c669628fe240?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
 | **[Holland America Line](http://www.hollandamerica.com/)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c1f27f1a1669054d300c?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
-| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6b16e3019f42096f7bd8ffcf?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
+| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6aabfca03e3ce93970c7b024?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
 | **[Helen of Troy](https://www.helenoftroy.com)** | **[Product Development Intern - OXO](https://jobright.ai/jobs/info/6b21c0bb232bf49fe2e7540c?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
 | **[Podium](https://www.podium.com)** | **[Product Intern](https://jobright.ai/jobs/info/6b0f4178e67c242f77940052?utm_campaign=1047&utm_source=git)** | Lehi, UT, United States | On Site | Dec 15 |
 | **[Oscar Health](http://www.hioscar.com)** | **[Technical Product Manager Intern](https://jobright.ai/jobs/info/6b21a9773313803f2057fe24?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
@@ -149,9 +150,8 @@ For a complete list, click the following sortable link below:
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Digital Product Analytics](https://jobright.ai/jobs/info/6b1ceb42f37a0e9d31bf8e22?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Jewelers Mutual Group](https://www.jewelersmutual.com/)** | **[Product Intern - Summer of 2027](https://jobright.ai/jobs/info/6ac7e40cfcdafb60c6a46795?utm_campaign=1047&utm_source=git)** | Neenah, WI, United States | On Site | Dec 12 |
 | **[Teradata](https://www.teradata.com)** | **[Product Manager Intern - Agentic Developer Platform](https://jobright.ai/jobs/info/6b00e84e2ad6cde5ef24ff18?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | On Site | Dec 12 |
-| ↳ | **[Product Manager Intern - Agentic Developer Platform](https://jobright.ai/jobs/info/6b03be5dba759e898387b91a?utm_campaign=1047&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 12 |
 | **[Pinterest](https://www.pinterest.com/)** | **[Product Manager Intern 2027 (USA)](https://jobright.ai/jobs/info/6b1c926e90b92e4d0cd57ff1?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 11 |
-| **[Kendra Scott](http://www.kendrascott.com)** | **[Product Development Intern](https://jobright.ai/jobs/info/6b1cb85b5ce7b69084d9ed84?utm_campaign=1047&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
+| **[Kendra Scott](http://www.kendrascott.com)** | **[Product Development Intern](https://jobright.ai/jobs/info/6b1cb1df49b4975ff6bdfb75?utm_campaign=1047&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
 | **[Tesla](https://www.tesla.com)** | **[Internship, Product Engineer, Applications Engineering (Summer 2027)](https://jobright.ai/jobs/info/6b1c9cc275a7562d0085da05?utm_campaign=1047&utm_source=git)** | Fremont, CA, United States | On Site | Dec 11 |
 | **[The Walt Disney Company](https://thewaltdisneycompany.com)** | **[Technical Product Management Intern, Summer 2027 Disney Experiences Orlando,  Florida Dec. 12, 2026](https://jobright.ai/jobs/info/6b1c976c2e69ff207dfbc43e?utm_campaign=1047&utm_source=git)** | Orlando, FL, United States | On Site | Dec 11 |
 | ↳ | **[Product Management Intern, Summer 2027 Disney Experiences Orlando,  Florida / Celebration,  Florida Dec. 11, 2026](https://jobright.ai/jobs/info/6b1c7c268765b02ed79b7886?utm_campaign=1047&utm_source=git)** | Orlando, FL, United States | On Site | Dec 11 |
