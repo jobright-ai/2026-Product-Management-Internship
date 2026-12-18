@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Rubrik](http://rubrik.com)** | **[Product Management Intern (Identity Resilience), Summer 2027](https://jobright.ai/jobs/info/6b25a38bb389ac6326ac27d7?utm_campaign=1047&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 18 |
 | **[Eulerity](https://www.eulerity.com)** | **[AI-First Product Manager Intern](https://jobright.ai/jobs/info/6b25966314df4cb6e63c59f3?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[General Motors](https://www.gm.com)** | **[2027 Intern - Product Management, Vehicle Autonomy (MS or MBA)](https://jobright.ai/jobs/info/6b24f78114df4cb6e63c1fe3?utm_campaign=1047&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 18 |
 | **[Rubrik](http://rubrik.com)** | **[Product Management Strategy Intern (MBA), Summer 2027](https://jobright.ai/jobs/info/6b25850214df4cb6e63c5237?utm_campaign=1047&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 18 |
@@ -67,8 +68,8 @@ For a complete list, click the following sortable link below:
 | **[Desjardins](https://www.desjardins.com)** | **[Internship, IT sector, Fall 2026](https://jobright.ai/jobs/info/6b256c9a095adb9185284d32?utm_campaign=1047&utm_source=git)** | Lévis, QC, Canada | Hybrid | Dec 18 |
 | **[Oliver Healthcare Packaging](https://www.oliverhcp.com)** | **[Marketing Intern – Product Management (MBA)](https://jobright.ai/jobs/info/6afdccfc0324c008a17e1153?utm_campaign=1047&utm_source=git)** | Grand Rapids, MI, United States | Hybrid | Dec 18 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Product Development Co-op, Shark (January through June)](https://jobright.ai/jobs/info/6aebace6765815f7d7462b6f?utm_campaign=1047&utm_source=git)** | Needham, MA, United States | On Site | Dec 18 |
-| **[Blackhawk Network](http://www.blackhawknetwork.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6ad5bff154bbabbab06eee09?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | On Site | Dec 18 |
-| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6a95b6b69fcec5442372ea03?utm_campaign=1047&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 18 |
+| **[Blackhawk Network](http://www.blackhawknetwork.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6a95b6b69fcec5442372ea03?utm_campaign=1047&utm_source=git)** | Pleasanton, CA, United States | On Site | Dec 18 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6ad5bff154bbabbab06eee09?utm_campaign=1047&utm_source=git)** | Coppell, TX, United States | On Site | Dec 18 |
 | **[Hourglass Cosmetics](https://www.hourglasscosmetics.com)** | **[Intern, Product Development](https://jobright.ai/jobs/info/6b00e57b0ae14188d58c2364?utm_campaign=1047&utm_source=git)** | West Hollywood, CA, United States | On Site | Dec 18 |
 | **[Medline](http://www.medline.com/home.jsp)** | **[MBA Intern, Product Management - Summer 2027](https://jobright.ai/jobs/info/6b256121b389ac6326ac02fc?utm_campaign=1047&utm_source=git)** | Northfield, IL, United States | Hybrid | Dec 18 |
 | **[IBM](http://www.ibm.com)** | **[Product Manager Spring Co-op 2027](https://jobright.ai/jobs/info/6a9e3424a7ba386c5d67105e?utm_campaign=1047&utm_source=git)** | Lowell, MA, United States | Hybrid | Dec 18 |
@@ -117,7 +118,7 @@ For a complete list, click the following sortable link below:
 | **[Ergodyne](https://www.ergodyne.com)** | **[Product Team Intern](https://jobright.ai/jobs/info/6b22ce03d650a1260a427188?utm_campaign=1047&utm_source=git)** | Greater Minneapolis–St. Paul Area, United States | On Site | Dec 16 |
 | **[IEEE](http://ieee.org)** | **[Summer Intern - Product Management](https://jobright.ai/jobs/info/6b22a1ced650a1260a4254ae?utm_campaign=1047&utm_source=git)** | Piscataway, NJ, United States | On Site | Dec 16 |
 | **[IBM](http://www.ibm.com)** | **[AI Foundations - Technical Product Management - Internship 2027](https://jobright.ai/jobs/info/6aea0e1c440b469a1c0a9df3?utm_campaign=1047&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 16 |
-| **[Nikkiso Clean Energy & Industrial Gases](https://nikkisoceig.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b0650b887d3139cb4fa0991?utm_campaign=1047&utm_source=git)** | Huntington Beach, CA, United States | On Site | Dec 16 |
+| **[Nikkiso Clean Energy & Industrial Gases](https://nikkisoceig.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6b062a08460ce5352ae3ebf7?utm_campaign=1047&utm_source=git)** | Huntington Beach, CA, United States | On Site | Dec 16 |
 | **[Coinbase](https://www.coinbase.com)** | **[Associate Product Manager Intern](https://jobright.ai/jobs/info/6aa08bdb500b01124c779b73?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 16 |
 | **[ByteDance](http://bytedance.com)** | **[Product Management Project Intern (Global Payment) - 2027 Start](https://jobright.ai/jobs/info/6b22870d714c4b0694cec225?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 16 |
 | **[Holland America Line](http://www.hollandamerica.com/)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6af7959a41166cab7564d460?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 16 |
@@ -134,7 +135,7 @@ For a complete list, click the following sortable link below:
 | **[Princess Cruises](http://www.princess.com)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c7f23e9ec7da8310e464?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
 | **[Carnival Corporation](http://carnivalcorp.com)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c1f81622c669628fe240?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
 | **[Holland America Line](http://www.hollandamerica.com/)** | **[Intern, Food & Beverage Product Development](https://jobright.ai/jobs/info/6b21c1f27f1a1669054d300c?utm_campaign=1047&utm_source=git)** | Seattle, WA, United States | Hybrid | Dec 15 |
-| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6ab6caf8d7fde2c08ec8979f?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
+| **[Copart](http://www.copart.com)** | **[Technology Product Analyst Intern](https://jobright.ai/jobs/info/6b16e3019f42096f7bd8ffcf?utm_campaign=1047&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
 | **[Helen of Troy](https://www.helenoftroy.com)** | **[Product Development Intern - OXO](https://jobright.ai/jobs/info/6b21c0bb232bf49fe2e7540c?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
 | **[Podium](https://www.podium.com)** | **[Product Intern](https://jobright.ai/jobs/info/6b0f4178e67c242f77940052?utm_campaign=1047&utm_source=git)** | Lehi, UT, United States | On Site | Dec 15 |
 | **[Oscar Health](http://www.hioscar.com)** | **[Technical Product Manager Intern](https://jobright.ai/jobs/info/6b21a9773313803f2057fe24?utm_campaign=1047&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Michael Foods](http://michaelfoods.com)** | **[Product Development Intern](https://jobright.ai/jobs/info/6b04a3bc7fd2e33bde095ef5?utm_campaign=1047&utm_source=git)** | Gaylord, MN, United States | On Site | Dec 15 |
 | **[Hightower](https://hightoweraccess.com)** | **[Advisor Products and Enablement Internship](https://jobright.ai/jobs/info/6b04c5b37fd2e33bde0975c1?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 15 |
 | **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e13de327d3e210d4ed8?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
-| **[ServiceNow](http://www.servicenow.com)** | **[Intern - Associate Inbound Product Manager](https://jobright.ai/jobs/info/6b2364e5426e365208320b62?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
