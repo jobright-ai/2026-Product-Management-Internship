@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Insulet Corporation](https://www.insulet.com)** | **[Intern, Product Management: June - August 2027 (Hybrid)](https://jobright.ai/jobs/info/6b0f935e7f9bce3d56c5b7ce?utm_campaign=1047&utm_source=git)** | Massachusetts, United States | Remote | Dec 23 |
 | **[Databricks](https://www.databricks.com)** | **[Product Design Intern (2027 Start)](https://jobright.ai/jobs/info/6ac975c96355f8776ff1917f?utm_campaign=1047&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 23 |
 | **[Badger Meter](http://badgermeter.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6af2034d0cb834dad9322115?utm_campaign=1047&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 23 |
 | **[Zurn Elkay Water Solutions](https://zurnelkay.com)** | **[Product Management Intern - Summer 2027](https://jobright.ai/jobs/info/6ad65c0254bbabbab06f74d8?utm_campaign=1047&utm_source=git)** | Downers Grove, IL, United States | On Site | Dec 23 |
@@ -129,9 +130,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[AI Product Operations Project Intern (TikTok-Platform Responsibility-Teen Experience) - 2027 Start](https://jobright.ai/jobs/info/6b12417ccb4e76ecee63ec68?utm_campaign=1047&utm_source=git)** | San Jose, CA, United States | On Site | Dec 20 |
 | **[Dorman Products](https://www.dormanproducts.com/)** | **[Product Intern Job Details / Dorman Products](https://jobright.ai/jobs/info/6af5b849323c531f31e2c433?utm_campaign=1047&utm_source=git)** | Colmar, Pennsylvania, United States | Hybrid | Dec 20 |
 | ↳ | **[Product Intern](https://jobright.ai/jobs/info/6af85fce4ddfc50167b975e8?utm_campaign=1047&utm_source=git)** | Colmar, Pennsylvania, United States | Hybrid | Dec 20 |
-| ↳ | **[Product Intern Job Details / Dorman Products](https://jobright.ai/jobs/info/6af5b847f10ae27369e1317b?utm_campaign=1047&utm_source=git)** | Colmar, Pennsylvania, United States | Hybrid | Dec 20 |
-| ↳ | **[Product Intern](https://jobright.ai/jobs/info/6ad1767118608b6f36f8437f?utm_campaign=1047&utm_source=git)** | Colmar, Pennsylvania, United States | Hybrid | Dec 20 |
+| ↳ | **[Product Intern Job Details / Dorman Products](https://jobright.ai/jobs/info/6b0f3662e67c242f7793fae5?utm_campaign=1047&utm_source=git)** | Colmar, Pennsylvania, United States | Hybrid | Dec 20 |
 | ↳ | **[Heavy Duty Product Intern](https://jobright.ai/jobs/info/6af85fb434e2d29dcb754963?utm_campaign=1047&utm_source=git)** | Colmar, Pennsylvania, United States | Hybrid | Dec 20 |
+| ↳ | **[Product Intern](https://jobright.ai/jobs/info/6ad1767118608b6f36f8437f?utm_campaign=1047&utm_source=git)** | Colmar, Pennsylvania, United States | Hybrid | Dec 20 |
 | **[Honeywell Technologies](http://www.honeywell.com)** | **[Product Management Intern (MBA)](https://jobright.ai/jobs/info/6b26be3e6b78cb638370a6bb?utm_campaign=1047&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 19 |
 | **[DwyerOmega](https://www.dwyeromega.com/en-us)** | **[Product Content Automation Intern](https://jobright.ai/jobs/info/6aee1d64c7498922fe0c81e3?utm_campaign=1047&utm_source=git)** | United States | Remote | Dec 19 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Product Management MBA Intern, Laptop - Summer 2027](https://jobright.ai/jobs/info/6b07704c6c5083822fdc9aeb?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 19 |
@@ -140,8 +141,8 @@ For a complete list, click the following sortable link below:
 | **[Nissan Motor Corporation](https://www.nissan-global.com/EN/)** | **[Cross Car Line Feature Strategy Intern - Summer 2027 - Franklin, TN](https://jobright.ai/jobs/info/6ad13242256e49282e6535a9?utm_campaign=1047&utm_source=git)** | Franklin, TN, United States | On Site | Dec 19 |
 | **[Vertiv](https://www.Vertiv.com)** | **[Product Development Process Intern (Graduate Level) (Summer 2027)](https://jobright.ai/jobs/info/6ab3dd1c0e0ae54eeea45168?utm_campaign=1047&utm_source=git)** | Westerville, OH, United States | On Site | Dec 19 |
 | ↳ | **[Product Management Intern - MBA (Summer 2027)](https://jobright.ai/jobs/info/6a7ca02983621355407aaa90?utm_campaign=1047&utm_source=git)** | Delaware, OH, United States | On Site | Dec 19 |
-| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98bf3dbb1f8967cee786?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
-| ↳ | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| **[Clearwater Analytics](https://clearwateranalytics.com)** | **[Technical Product Management Intern](https://jobright.ai/jobs/info/6a975492246d697dcee04ee2?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aad98bf3dbb1f8967cee786?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Product Management Intern](https://jobright.ai/jobs/info/6aae0e142e757fcb5c8bae85?utm_campaign=1047&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | **[ROCKWOOL Group](https://www.rockwoolgroup.com/)** | **[Associate Product Mgmt. Intern - 1 year duration, full-time, in Chicago, IL](https://jobright.ai/jobs/info/6ad120a5ae21edea94fd3e3c?utm_campaign=1047&utm_source=git)** | Chicago, IL, United States | On Site | Dec 19 |
 | **[Niterra North America, Inc.](https://niterranorthamerica.com)** | **[Product Analyst Intern](https://jobright.ai/jobs/info/6b2624e1095adb918528936f?utm_campaign=1047&utm_source=git)** | Wixom, Michigan, United States | Hybrid | Dec 18 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[General Motors](https://www.gm.com)** | **[2027 Intern - Product Management, Vehicle Autonomy (MS or MBA)](https://jobright.ai/jobs/info/6b24f78114df4cb6e63c1fe3?utm_campaign=1047&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 18 |
 | **[Shure](http://www.shure.com)** | **[Global Product Management Data Intern](https://jobright.ai/jobs/info/6b137e82de6c72603b51280a?utm_campaign=1047&utm_source=git)** | Niles, IL, United States | Hybrid | Dec 18 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Product Management MBA Intern, Data Center GPU - Summer 2027](https://jobright.ai/jobs/info/6ae56a7eeab1f967309814f6?utm_campaign=1047&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 18 |
-| **[Desjardins](https://www.desjardins.com)** | **[Internship, IT sector, Fall 2026](https://jobright.ai/jobs/info/6b256c9a095adb9185284d32?utm_campaign=1047&utm_source=git)** | Lévis, QC, Canada | Hybrid | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
